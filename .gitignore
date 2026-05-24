@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+DerivedData/
+*.xcworkspace
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+*.xcuserstate
+xcuserdata/
+
+# Local app bundles and generated artifacts
+*.app/
+output/
+
+# Local databases, logs, and temporary files
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.tmp
+*.bak
+
+# Environment and editor-local files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
